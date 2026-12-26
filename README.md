@@ -46,7 +46,8 @@ SmartPool steruje filtracją, dezynfekcją, ogrzewaniem solarnym i oświetleniem
 
 **Przycisk oświetlenia:** krótkie naciśnięcie przełącza światło, przytrzymanie przełącza zabezpieczenie.
 
-> [!WARNING]
+> **⚠️ Ostrzeżenie**
+>
 > Urządzenia basenowe są zasilane napięciem sieciowym i pracują w pobliżu wody. Instalację powinien wykonać uprawniony elektryk, z wyłącznikiem różnicowoprądowym i odpowiednią obudową.
 
 ## Kanały w SUPLA
@@ -83,7 +84,8 @@ Pierwsze wgranie za pomocą [esptool](https://github.com/espressif/esptool):
 esptool --chip esp32 write_flash 0x0 firmware/SmartPool-v2.0-full.bin
 ```
 
-> [!CAUTION]
+> **🛑 Uwaga**
+>
 > Plik `full` nadpisuje całą pamięć, także zapisane ustawienia. Do aktualizacji działającego sterownika używaj pliku bez `full` w nazwie.
 
 ### Samodzielna kompilacja
@@ -136,3 +138,12 @@ SmartPool/
 ## Zobacz też
 
 [**SmartReef**](https://github.com/Lector81/SmartReef): sterownik akwarium morskiego dla SUPLA.
+
+## Wsparcie projektu
+
+SmartPool jest darmowy. Jeśli Ci się przydaje i chcesz wesprzeć jego rozwój, możesz przekazać dowolną darowiznę:
+
+* [PayPal](https://www.paypal.com/paypalme/Lector)
+* [buycoffee.to](https://buycoffee.to/lector)
+
+Darowizna jest dobrowolna i niczego nie odblokowuje: wszystkie funkcje są dostępne dla każdego. Dziękuję!
