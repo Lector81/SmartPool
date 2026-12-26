@@ -136,10 +136,6 @@ SmartPool/
 └── firmware/              # gotowe pliki do wgrania
 ```
 
-## Zobacz też
-
-[**SmartReef**](https://github.com/Lector81/SmartReef): sterownik akwarium morskiego dla SUPLA.
-
 ## Wsparcie projektu
 
 SmartPool jest darmowy. Jeśli Ci się przydaje i chcesz wesprzeć jego rozwój, możesz przekazać dowolną darowiznę:
