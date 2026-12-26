@@ -46,7 +46,7 @@ SmartPool steruje filtracją, dezynfekcją, ogrzewaniem solarnym i oświetleniem
 
 **Przycisk oświetlenia:** krótkie naciśnięcie przełącza światło, przytrzymanie przełącza zabezpieczenie.
 
-> **⚠️ Ostrzeżenie**
+> <img src="docs/ostrzezenie.svg" alt="Ostrzeżenie" height="24">
 >
 > Urządzenia basenowe są zasilane napięciem sieciowym i pracują w pobliżu wody. Instalację powinien wykonać uprawniony elektryk, z wyłącznikiem różnicowoprądowym i odpowiednią obudową.
 
@@ -84,7 +84,7 @@ Pierwsze wgranie za pomocą [esptool](https://github.com/espressif/esptool):
 esptool --chip esp32 write_flash 0x0 firmware/SmartPool-v2.0-full.bin
 ```
 
-> **🛑 Uwaga**
+> <img src="docs/uwaga.svg" alt="Uwaga" height="24">
 >
 > Plik `full` nadpisuje całą pamięć, także zapisane ustawienia. Do aktualizacji działającego sterownika używaj pliku bez `full` w nazwie.
 
@@ -132,6 +132,7 @@ Strony `/smartpool` i `/update` nie wymagają logowania. Używaj sterownika w za
 SmartPool/
 ├── SmartPool.ino          # główny program
 ├── HTTPUpdateServer.h     # strona aktualizacji firmware
+├── docs/                  # grafiki do README
 └── firmware/              # gotowe pliki do wgrania
 ```
 
